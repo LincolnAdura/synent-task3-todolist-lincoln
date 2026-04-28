@@ -24,7 +24,7 @@ python todo_list.py
 ```
 
 ## Demo Video
-[Click here to watch the demo](paste-your-video-link-here)
+[Click here to watch the demo](https://www.linkedin.com/posts/lincoln-adura-9b41582a2_internship-python-programming-activity-7455014852458127360-ZIbs?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEj-PJgB4bj8FKDCrrZe1jolwLJuoSNjIw4)
 
 ## Tools Used
 - Python 3
